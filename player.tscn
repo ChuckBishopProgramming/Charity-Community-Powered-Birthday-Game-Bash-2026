@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://blfbswaovluw7"]
+
+[ext_resource type="Script" uid="uid://mkwqes4e0id2" path="res://player.gd" id="1_sweqy"]
+[ext_resource type="Texture2D" uid="uid://oovndom1dmkj" path="res://dodge_the_creeps_2d_assets/art/playerPink_up1.png" id="2_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://u1p3osmkp6ec" path="res://dodge_the_creeps_2d_assets/art/playerPink_up2.png" id="3_dw050"]
+[ext_resource type="Texture2D" uid="uid://bk8h138ev2i02" path="res://dodge_the_creeps_2d_assets/art/playerPink_up3.png" id="4_b26j0"]
+[ext_resource type="Texture2D" uid="uid://cl0ovfingu866" path="res://dodge_the_creeps_2d_assets/art/playerPink_walk1.png" id="5_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://dtydqpt66uvem" path="res://dodge_the_creeps_2d_assets/art/playerPink_walk2.png" id="6_dw050"]
+[ext_resource type="Texture2D" uid="uid://b53pve1r13kms" path="res://dodge_the_creeps_2d_assets/art/playerPink_walk3.png" id="7_b26j0"]
+[ext_resource type="Texture2D" uid="uid://h022r6vdqonk" path="res://dodge_the_creeps_2d_assets/art/tool1_staticCake.png" id="8_dw050"]
+[ext_resource type="Texture2D" uid="uid://lpmb61tl77w" path="res://dodge_the_creeps_2d_assets/art/tool2_staticFruitPunchWithPlate.png" id="9_b26j0"]
+[ext_resource type="Texture2D" uid="uid://c31xjar1oq31d" path="res://dodge_the_creeps_2d_assets/art/clothing_hat_static.png" id="10_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://bg3qcdi8thi7h" path="res://dodge_the_creeps_2d_assets/art/blower.png" id="11_nvl01"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_1jxqw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dw050")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_b26j0")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_1jxqw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dw050")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_b26j0")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 78.0
+height = 274.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_dw050")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_57qmd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_b26j0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d0u6y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_n7ghd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3gngh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_nvl01")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Player" type="Area2D" unique_id=1039445059]
+collision_layer = 15
+collision_mask = 15
+script = ExtResource("1_sweqy")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=791833799]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"up"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=346537212]
+shape = SubResource("CapsuleShape2D_g4v7s")
+debug_color = Color(0.890137, 0.21091738, 0.62374073, 0.41960785)
+
+[node name="PlayerSays" type="Label" parent="." unique_id=834898899]
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Hey!"
+
+[node name="PlayerCake" type="AnimatedSprite2D" parent="." unique_id=1580599653]
+visible = false
+position = Vector2(84, -28)
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+
+[node name="PlayerFruitPunch" type="AnimatedSprite2D" parent="." unique_id=1151708519]
+visible = false
+position = Vector2(73, -12)
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_57qmd")
+
+[node name="PlayerHat" type="AnimatedSprite2D" parent="." unique_id=451115436]
+visible = false
+position = Vector2(-7, -151)
+sprite_frames = SubResource("SpriteFrames_d0u6y")
+
+[node name="PlayerBlower" type="AnimatedSprite2D" parent="." unique_id=870869188]
+visible = false
+position = Vector2(-37, -54)
+sprite_frames = SubResource("SpriteFrames_3gngh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

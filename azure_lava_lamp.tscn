@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://cvun4n5vdmeoc"]
+
+[ext_resource type="Script" uid="uid://k4dfknleh8lc" path="res://static_body_2d.gd" id="1_akkyy"]
+[ext_resource type="Texture2D" uid="uid://dyql3taubhycq" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp1.png" id="2_0i51n"]
+[ext_resource type="Texture2D" uid="uid://bd37q60xmyleq" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp2.png" id="3_lh68u"]
+[ext_resource type="Texture2D" uid="uid://ggf6fkiiudx3" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp3.png" id="4_j3nkr"]
+[ext_resource type="Texture2D" uid="uid://bt1nflkkxcph0" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp4.png" id="5_u7itm"]
+[ext_resource type="Texture2D" uid="uid://r48r0qfwf00l" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp5.png" id="6_yuksr"]
+[ext_resource type="Texture2D" uid="uid://bi5pwntu2kjql" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp6.png" id="7_kodrl"]
+[ext_resource type="Texture2D" uid="uid://bhj66qfo2f6mk" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp7.png" id="8_atklj"]
+[ext_resource type="Texture2D" uid="uid://chsryul4j11re" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp8.png" id="9_m02dp"]
+[ext_resource type="Texture2D" uid="uid://b1jyu3pf42cst" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp9.png" id="10_5ri0h"]
+[ext_resource type="Texture2D" uid="uid://b8f3m13pl7qsk" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp10.png" id="11_b4pgd"]
+[ext_resource type="Texture2D" uid="uid://dqxo5k0wbqdkt" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp11.png" id="12_4r8gi"]
+[ext_resource type="Texture2D" uid="uid://c6ymkm4kst0s" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp12.png" id="13_p6wj4"]
+[ext_resource type="Texture2D" uid="uid://cnjyfge0lce2j" path="res://dodge_the_creeps_2d_assets/art/decor_AzureLavaLamp13.png" id="14_2vxn8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0i51n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_lh68u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_j3nkr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_u7itm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yuksr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kodrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_atklj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_m02dp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5ri0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_b4pgd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_4r8gi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_p6wj4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_2vxn8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="AzureLavaLamp" type="StaticBody2D" unique_id=236173543]
+script = ExtResource("1_akkyy")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1870938919]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+frame_progress = 0.23431994
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=201137511]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

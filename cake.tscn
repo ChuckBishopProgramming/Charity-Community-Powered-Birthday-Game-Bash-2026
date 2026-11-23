@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://biaj4h10phecd"]
+
+[ext_resource type="Texture2D" uid="uid://h022r6vdqonk" path="res://dodge_the_creeps_2d_assets/art/tool1_staticCake.png" id="2_w0k45"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_w0k45")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yf5fn"]
+radius = 64.0
+
+[node name="Cake" type="RigidBody2D" unique_id=264651906]
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1794990318]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=113895522]
+shape = SubResource("CircleShape2D_yf5fn")

@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://bql367ox21la7"]
+
+[ext_resource type="Script" uid="uid://q1h28aak07v7" path="res://hud.gd" id="1_64ctp"]
+[ext_resource type="FontFile" uid="uid://bpag04c80o8s3" path="res://dodge_the_creeps_2d_assets/fonts/LoveYaLikeASister-Regular.ttf" id="2_8sq4i"]
+[ext_resource type="FontFile" uid="uid://ks2v2igknnnf" path="res://dodge_the_creeps_2d_assets/fonts/Ranchers-Regular.ttf" id="3_640wx"]
+
+[sub_resource type="InputEventAction" id="InputEventAction_7mycd"]
+action = &"start_game"
+
+[sub_resource type="Shortcut" id="Shortcut_lquwl"]
+events = [SubResource("InputEventAction_7mycd")]
+
+[node name="HUD" type="CanvasLayer" unique_id=1207505302]
+script = ExtResource("1_64ctp")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=790824489]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -28.0
+offset_right = 28.0
+offset_bottom = 253.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_8sq4i")
+theme_override_font_sizes/font_size = 100
+text = "0
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Message" type="Label" parent="." unique_id=1732812559]
+custom_minimum_size = Vector2(1, 1)
+custom_maximum_size = Vector2(1200, 500)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -584.0
+offset_top = -236.0
+offset_right = 603.0
+offset_bottom = -49.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_8sq4i")
+theme_override_font_sizes/font_size = 150
+text = "Serve The Guests!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="StartButton" type="Button" parent="." unique_id=1126563360]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -140.0
+offset_right = 100.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.54990363, 0.5914605, 0.15044156, 1)
+theme_override_fonts/font = ExtResource("3_640wx")
+theme_override_font_sizes/font_size = 120
+shortcut = SubResource("Shortcut_lquwl")
+text = "Start"
+flat = true
+
+[node name="MessageTimer" type="Timer" parent="." unique_id=216429654]
+wait_time = 2.0
+one_shot = true
+
+[node name="Pause" type="Button" parent="." unique_id=1767380776]
+offset_left = 1840.0
+offset_top = -56.0
+offset_right = 1919.0
+offset_bottom = 123.0
+theme_override_font_sizes/font_size = 125
+text = "="
+flat = true
+
+[node name="PausePopup" type="Label" parent="." unique_id=2147176488]
+visible = false
+offset_left = 648.0
+offset_top = 424.0
+offset_right = 1420.0
+offset_bottom = 697.0
+theme_override_fonts/font = ExtResource("3_640wx")
+theme_override_font_sizes/font_size = 200
+text = "PAUSED"
+
+[node name="ExitPause" type="Button" parent="." unique_id=1636295487]
+visible = false
+offset_left = 776.0
+offset_top = 648.0
+offset_right = 1126.0
+offset_bottom = 766.0
+theme_override_fonts/font = ExtResource("2_8sq4i")
+theme_override_font_sizes/font_size = 80
+text = "Unpause"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="timeout" from="MessageTimer" to="." method="_on_message_timer_timeout"]
+[connection signal="pressed" from="Pause" to="." method="_on_pause_pressed"]
+[connection signal="pressed" from="ExitPause" to="." method="_on_exit_pause_pressed"]

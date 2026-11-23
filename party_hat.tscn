@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://d2oq47ohlmcc8"]
+
+[ext_resource type="Texture2D" uid="uid://c31xjar1oq31d" path="res://dodge_the_creeps_2d_assets/art/clothing_hat_static.png" id="1_tsl2p"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tsl2p")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(80, 96)
+
+[node name="PartyHat" type="RigidBody2D" unique_id=954770575]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1616631200]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=855776411]
+shape = SubResource("RectangleShape2D_yf5fn")

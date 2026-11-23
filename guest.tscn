@@ -1,0 +1,219 @@
+[gd_scene format=3 uid="uid://dun4p3anwy4ml"]
+
+[ext_resource type="Script" uid="uid://c05kuyv2t000j" path="res://guest.gd" id="1_3qn0h"]
+[ext_resource type="Texture2D" uid="uid://xtmmrbkg0ngk" path="res://dodge_the_creeps_2d_assets/art/guestSpriteYellow_nod1.png" id="1_q12tf"]
+[ext_resource type="Texture2D" uid="uid://bucqbxl4cls5x" path="res://dodge_the_creeps_2d_assets/art/guestSpriteYellow_nod2.png" id="2_3qn0h"]
+[ext_resource type="Texture2D" uid="uid://b7j2dl12oktwr" path="res://dodge_the_creeps_2d_assets/art/guestSpriteBlue_nod1.png" id="2_kvovh"]
+[ext_resource type="Texture2D" uid="uid://kiy6lbh65ime" path="res://dodge_the_creeps_2d_assets/art/guestSpriteBlue_nod2.png" id="3_j7jkh"]
+[ext_resource type="Texture2D" uid="uid://dqdi5x2rkj2s2" path="res://dodge_the_creeps_2d_assets/art/guestSpriteYellow_nod3.png" id="3_takov"]
+[ext_resource type="Texture2D" uid="uid://cjuhvigj8ci0u" path="res://dodge_the_creeps_2d_assets/art/guestSpriteYellow_nod4.png" id="4_ue650"]
+[ext_resource type="Texture2D" uid="uid://4x1iubqx3yf0" path="res://dodge_the_creeps_2d_assets/art/guestSpriteBlue_nod3.png" id="4_vwbr6"]
+[ext_resource type="Texture2D" uid="uid://sa686kflufpn" path="res://dodge_the_creeps_2d_assets/art/guestSpriteBlue_nod4.png" id="5_xrqlw"]
+[ext_resource type="Texture2D" uid="uid://ci17evdpl45nf" path="res://dodge_the_creeps_2d_assets/art/guestSpriteGreen_nod1.png" id="6_1kuvu"]
+[ext_resource type="Texture2D" uid="uid://c8cx0anirx1ky" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim1.png" id="6_rouda"]
+[ext_resource type="Texture2D" uid="uid://c5aie54ojw5al" path="res://dodge_the_creeps_2d_assets/art/guestSpriteGreen_nod2.png" id="7_jps5d"]
+[ext_resource type="Texture2D" uid="uid://l3heagc0ft5v" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim2.png" id="7_lipf4"]
+[ext_resource type="Texture2D" uid="uid://bomfexkltt0wx" path="res://dodge_the_creeps_2d_assets/art/guestSpriteGreen_nod3.png" id="8_5bq1s"]
+[ext_resource type="Texture2D" uid="uid://cppdsvtq8j60n" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim3.png" id="8_jrtlr"]
+[ext_resource type="Texture2D" uid="uid://dk3xg8ixsycq5" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim4.png" id="9_1s6pt"]
+[ext_resource type="Texture2D" uid="uid://bgprgxh2kh54w" path="res://dodge_the_creeps_2d_assets/art/guestSpriteGreen_nod4.png" id="9_06dcs"]
+[ext_resource type="Texture2D" uid="uid://dsedbkqo5sjj0" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim5.png" id="10_jrqof"]
+[ext_resource type="Texture2D" uid="uid://be2fyq30s37vu" path="res://dodge_the_creeps_2d_assets/art/guestSpritePink_nod1.png" id="10_mx3tn"]
+[ext_resource type="Texture2D" uid="uid://6ytwvc2ramp5" path="res://dodge_the_creeps_2d_assets/art/guestSpritePink_nod2.png" id="11_51hvn"]
+[ext_resource type="Texture2D" uid="uid://dt7w5qbmxotdy" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim6.png" id="11_ecr0t"]
+[ext_resource type="Texture2D" uid="uid://0j4ox5omb262" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim7.png" id="12_4my04"]
+[ext_resource type="Texture2D" uid="uid://babfhqm2tumti" path="res://dodge_the_creeps_2d_assets/art/guestSpritePink_nod3.png" id="12_y0o3g"]
+[ext_resource type="Texture2D" uid="uid://cs27ucxnl40te" path="res://dodge_the_creeps_2d_assets/art/guestSpritePink_nod4.png" id="13_mlr1f"]
+[ext_resource type="Texture2D" uid="uid://ui173m8kx6dv" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim8.png" id="13_whscl"]
+[ext_resource type="Texture2D" uid="uid://bmpdhawsoebh1" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim9.png" id="14_xuftv"]
+[ext_resource type="Texture2D" uid="uid://blam1eu01idc6" path="res://dodge_the_creeps_2d_assets/art/statusHungry_anim10.png" id="15_wjb6i"]
+[ext_resource type="Texture2D" uid="uid://b4n267xyv8r7" path="res://dodge_the_creeps_2d_assets/art/statusHungry_static1.png" id="18_vwbr6"]
+[ext_resource type="Texture2D" uid="uid://c31xjar1oq31d" path="res://dodge_the_creeps_2d_assets/art/clothing_hat_static.png" id="28_j7jkh"]
+[ext_resource type="Texture2D" uid="uid://lpmb61tl77w" path="res://dodge_the_creeps_2d_assets/art/tool2_staticFruitPunchWithPlate.png" id="30_xrqlw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_kvovh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_j7jkh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_vwbr6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xrqlw")
+}],
+"loop": 1,
+"name": &"nod_blue",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_1kuvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jps5d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5bq1s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_06dcs")
+}],
+"loop": 1,
+"name": &"nod_green",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_mx3tn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_51hvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y0o3g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_mlr1f")
+}],
+"loop": 1,
+"name": &"nod_pink",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_q12tf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3qn0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_takov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ue650")
+}],
+"loop": 1,
+"name": &"nod_yellow",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_vwbr6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"full",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_rouda")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lipf4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_jrtlr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_1s6pt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_jrqof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ecr0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_4my04")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_whscl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_xuftv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_wjb6i")
+}],
+"loop": 1,
+"name": &"hungry",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(160, 262.5)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wgxnn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_j7jkh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_avnxn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_xrqlw")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Guest" type="RigidBody2D" unique_id=2086988375]
+position = Vector2(-2, 11)
+collision_layer = 2
+collision_mask = 15
+gravity_scale = 0.0
+script = ExtResource("1_3qn0h")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1624054576]
+position = Vector2(0.75, 0)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"nod_blue"
+
+[node name="StatusAnimHungry" type="AnimatedSprite2D" parent="AnimatedSprite2D" unique_id=918635365]
+position = Vector2(84.25, -119)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+speed_scale = 0.1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2065164259]
+position = Vector2(3, 7)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=639027316]
+scale = Vector2(0.65, 0.65)
+
+[node name="Timer" type="Timer" parent="." unique_id=211420761]
+
+[node name="GuestHat" type="AnimatedSprite2D" parent="." unique_id=1003360776]
+visible = false
+position = Vector2(-5, -153)
+sprite_frames = SubResource("SpriteFrames_wgxnn")
+
+[node name="GuestFruitPunch" type="AnimatedSprite2D" parent="." unique_id=1709479510]
+visible = false
+position = Vector2(88, 23)
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_avnxn")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

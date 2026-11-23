@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://bviv7eh4lntrl"]
+
+[ext_resource type="Script" uid="uid://vvdhn8cchpbv" path="res://mob.gd" id="1_1qmh0"]
+[ext_resource type="Texture2D" uid="uid://cx2588miv1h4o" path="res://dodge_the_creeps_2d_assets/art/sockFlyingAlt_1.png" id="2_1qmh0"]
+[ext_resource type="Texture2D" uid="uid://yldwvhhcetdq" path="res://dodge_the_creeps_2d_assets/art/sockFlyingAlt_2.png" id="3_gfurk"]
+[ext_resource type="Texture2D" uid="uid://dgidm78314van" path="res://dodge_the_creeps_2d_assets/art/sockSwimming_1.png" id="4_ieysi"]
+[ext_resource type="Texture2D" uid="uid://41wvkseg5mfl" path="res://dodge_the_creeps_2d_assets/art/sockSwimming_2.png" id="5_cixyi"]
+[ext_resource type="Texture2D" uid="uid://d0vjb4qg7h5r5" path="res://dodge_the_creeps_2d_assets/art/sockWalking_1.png" id="6_7ulmv"]
+[ext_resource type="Texture2D" uid="uid://cti82inot7haw" path="res://dodge_the_creeps_2d_assets/art/sockWalking_2.png" id="7_pcqmr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_1qmh0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_gfurk")
+}],
+"loop": 1,
+"name": &"fly",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ieysi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cixyi")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_7ulmv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_pcqmr")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 3.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
+radius = 37.0
+height = 98.0
+
+[node name="Mob" type="RigidBody2D" unique_id=630536801]
+position = Vector2(2, 0)
+collision_layer = 8
+collision_mask = 0
+gravity_scale = 0.0
+script = ExtResource("1_1qmh0")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=276024456]
+position = Vector2(0.75, 0)
+scale = Vector2(0.7386364, 0.75)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"fly"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=449813226]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_yf5fn")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1272079369]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
