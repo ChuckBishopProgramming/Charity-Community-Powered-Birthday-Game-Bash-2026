@@ -9,6 +9,10 @@ INKSCAPE
 GODOT (GDSCRIPT)
 DRAW.IO
 LMMS
+OBS
+TWITCH
 
-Money Raised:
-$700 for MSF/Doctors Without Borders
+GOAL: $1000.00 USD
+
+RAISED: $1002 USD for MSF/Doctors Without Borders
+
